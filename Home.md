@@ -20,6 +20,8 @@
 - NVM
 - logz.io
 - email
+- new relic
+- blackfire
 
 * https://devdocs.magento.com/#/individual-contributors
 * https://github.com/magento/magento2
